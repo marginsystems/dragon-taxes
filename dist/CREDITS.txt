@@ -1,0 +1,5 @@
+Dragon Tax Return Simulator 2015 by Matt Walsh, https://github.com/walsh9/dragon-taxes, MIT.
+
+Fonts, bundled in fonts/google with licence texts in fonts/licenses: Shadows Into Light, Waiting for the Sunrise and Annie Use Your Telescope by Kimberly Geswein; Kaushan Script; Roboto Mono; Satisfy; Great Vibes; Merriweather; Special Elite; Rye; Miltonian Tattoo; Sancreek; Noto Sans Symbols 2 (shop symbols, replacing TypoBackgrounds by Manfred Klein which is not redistributable).
+
+Libraries, bundled in lib: jQuery 3.2.1, jQuery UI 1.12.1, Handlebars 3.0.3, all MIT.

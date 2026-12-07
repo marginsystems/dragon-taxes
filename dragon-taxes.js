@@ -1,23 +1,18 @@
 /*Preload Assets*/
-WebFontConfig = {
-  active: function() {
-    $('#loadscreen').fadeOut(400);
-    console.log('Fonts loaded.');
-  },
-  google: {
-    families: ['Shadows Into Light','Waiting for the Sunrise','Annie Use Your Telescope','Kaushan Script','Roboto Mono','Satisfy','Great Vibes','Merriweather','Special Elite','Rye','Miltonian Tattoo','Sancreek']
-  },
-  custom: {
-    families: ['typobackgroundsregular'],
-    urls: ['fonts/typoBackgrounds/typoBackgrounds.css']
-  }
-};
+var fontLoads = [
+  ['Shadows Into Light', 'a'], ['Waiting for the Sunrise', 'a'], ['Annie Use Your Telescope', 'a'],
+  ['Kaushan Script', 'a'], ['Roboto Mono', 'a'], ['Satisfy', 'a'], ['Great Vibes', 'a'],
+  ['Merriweather', 'a'], ['Special Elite', 'a'], ['Rye', 'a'], ['Miltonian Tattoo', 'a'],
+  ['Sancreek', 'a'], ['typobackgroundsregular', '\u273F']
+];
 
-(function(d) {
-  var wf = d.createElement('script'), s = d.scripts[0];
-  wf.src = 'https://ajax.googleapis.com/ajax/libs/webfont/1.5.18/webfont.js';
-  s.parentNode.insertBefore(wf, s);
-})(document);
+function hideLoadScreen() {
+  $('#loadscreen').fadeOut(400);
+}
+
+Promise.all(fontLoads.map(function(f) {
+  return document.fonts.load('16px "' + f[0] + '"', f[1]);
+})).then(hideLoadScreen, hideLoadScreen);
 
 /* Helper methods */
 function getRandomInt(min, max) {
@@ -214,7 +209,7 @@ Handlebars.registerHelper('fancyTitle', function(chance) {
 });
 
 Handlebars.registerHelper('randomLetter', function() {
-  return  getRandom("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz12345678".split(""));
+  return getRandom("\u2726\u2727\u2731\u2732\u2733\u2734\u2735\u2736\u2737\u2738\u2739\u273A\u273B\u273C\u273D\u273E\u273F\u2740\u2741\u2742\u2743\u2744\u2745\u2746\u2747\u2748\u2749\u274A\u274B\u2756".split(""));
 }); 
 
 var aideTitles = ["Aide", "Secretary", "Clerk", "Assistant", "Personal Aide", "Personal Clerk"];

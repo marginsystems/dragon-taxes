@@ -86,7 +86,6 @@ The following tools and libraries were used:
 
 Thanks to the creators of the following fonts:
 
-- TypoBackgrounds by [Manfred Klein](http://manfred-klein.ina-mar.com)
 - Annie Use Your Telescope, Shadows into Light, and Waiting for the Sunrise by [Kimblery Geswein](http://www.kimberlygeswein.com)
 - Kaushan Script and Miltonian Tattoo by [Pablo Impallari](http://www.impallari.com)
 - Roboto Mono by [Christian Robertson](http://betatype.com)
@@ -102,3 +101,6 @@ Thanks to the creators of the following fonts:
 Dragon Tax Simulator 2015 is © Matt Walsh 2015 under the MIT License.
 
 TypoBackgrounds font is © Manfred Klein, used under Simple Terms of Use at http://manfred-klein.ina-mar.com
+## Open Web Arcade build
+
+The `openwebarcade` branch carries a static build in `dist` for Open Web Arcade. TypoBackgrounds by Manfred Klein is not under a redistributable licence, so the shop-symbol ornaments are now drawn with the florets and stars of Noto Sans Symbols 2 (SIL OFL 1.1) under the same `typobackgroundsregular` family name, and `randomLetter` picks from those dingbats. jQuery, jQuery UI, Handlebars and every font are bundled in `lib` and `fonts` instead of loaded from CDNs, and Web Font Loader is replaced by `document.fonts`. Font licence texts are in `fonts/licenses`. Upstream: https://github.com/walsh9/dragon-taxes

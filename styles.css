@@ -440,11 +440,11 @@ border-bottom: 1px solid black;
 .shopkeeper-complaint.symbol-variant-1 .symbol {
     width: 33px;
     height: 33px;
-    font-size: 50px;
-    line-height: 30px;
+    font-size: 36px;
+    line-height: 33px;
     border-radius: 50%;
     overflow: hidden;
-    text-indent: -11px;
+    text-indent: 0;
     border: 1px solid #333;
 }
 .shopkeeper-complaint.paper-shade-variant-1 {
